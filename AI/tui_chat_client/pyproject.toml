@@ -1,0 +1,22 @@
+[project]
+name = "tui-chat-client"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Horst Fleischer", email = "horst.fleischer@tietoevry.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "mcp>=2.3.0",
+    "openai>=3.51.0",
+    "python-dotenv>=1.2.4",
+    "textual>=8.2.8",
+]
+
+[project.scripts]
+tui-chat-client = "tui_chat_client:main"
+
+[build-system]
+requires = ["uv_build>=0.12.24,<0.13.0"]
+build-backend = "uv_build"

@@ -1,0 +1,22 @@
+[project]
+name = "structured-output"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Horst Fleischer", email = "horst.fleischer@tietoevry.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "dotenv>=0.9.9",
+    "openai>=3.51.0",
+    "pydantic>=2.14.3",
+    "requests>=2.34.2",
+]
+
+[project.scripts]
+structured-output = "structured_output:main"
+
+[build-system]
+requires = ["uv_build>=0.12.24,<0.13.0"]
+build-backend = "uv_build"

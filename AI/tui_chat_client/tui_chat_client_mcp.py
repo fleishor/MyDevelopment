@@ -31,9 +31,9 @@ from textual.app import App, ComposeResult
 from textual.widgets import Footer, Input, RichLog, Static
 
 
-load_dotenv()
-API_KEY = os.getenv("OPENAI_API_KEY")
+load_dotenv("../.env")
 
+API_KEY = os.getenv("OPENAI_API_KEY")
 MODEL = os.getenv("OPENAI_MODEL", "gpt-6-luna")
 SYSTEM_PROMPT = os.getenv(
     "OPENAI_SYSTEM_PROMPT",

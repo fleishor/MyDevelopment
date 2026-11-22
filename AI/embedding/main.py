@@ -3,9 +3,10 @@ import numpy as np
 from openai import OpenAI
 from dotenv import load_dotenv
 
-load_dotenv()
+load_dotenv("../.env")
+
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
-MODEL = os.getenv("OPENAI_MODEL", "text-embedding-3-small")
+MODEL = os.getenv("OPENAI_EMBEDDING_MODEL", "text-embedding-3-small")
 DIMENSIONS = int(os.getenv("EMBEDDING_DIMENSIONS", 1536))
 
 client = OpenAI(api_key=os.environ["OPENAI_API_KEY"])
